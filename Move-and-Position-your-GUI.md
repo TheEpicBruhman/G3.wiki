@@ -43,7 +43,7 @@ Rotation is analogous to workspace rotation on g3Parts, but differs for g3Gui
 
 Rotation acting on g3Gui acts as a PivotTo, rotating all of its parts about its RotationCenter (Default 0, 0, 0, or at the center of the gui)
 
-#### Rotating a GUI about a rotation center (0, 0, 0)
+#### Rotating a GUI on the X axis
 
 <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/Pfourth-compressed.gif" height = "auto" width = "400"/>
 
@@ -51,6 +51,6 @@ Rotation acting on g3Gui acts as a PivotTo, rotating all of its parts about its 
 
 RotationCenter is only on g3Gui, and works like a model's pivot. It works as a relative shift from the GUIs center, and is only used to determine where the rotation is rotating about
 
-#### Rotating a GUI about a rotation center (0, 5, 0)
+#### Rotating a GUI on the X axis about a rotation center (0, 5, 0)
 
 <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/Pfifth-compressed.gif" height = "auto" width = "400"/>
