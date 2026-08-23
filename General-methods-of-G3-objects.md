@@ -64,7 +64,7 @@ Adds the instance to the top level of the g3Any table, while also handling uniqu
 
 # g3Gui
 
-## g3Gui.VelocityIterative
+## g3Gui:VelocityIterative(point: g3.point)
 
 Functions the same as Velocity, but ALSO passes the velocity on to all of its children GUI
 
@@ -75,3 +75,13 @@ Functions the same as Velocity, but ALSO passes the velocity on to all of its ch
 ***
 
 # g3Part
+
+## g3Part:AttachSurfaceGui(name: string)
+
+Used as a shorthand for easily adding new Surface Guis to parts
+
+Made specifically for creating G3 GUIs from scratch, as it automatically attaches the Surface Gui to the back face
+
+#### Attaching a Surface Gui alongside adding a frame with a red background color
+
+<img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/methodsAttachSurfaceGui.gif" height = "auto" width = "400">
