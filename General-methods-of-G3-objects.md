@@ -33,7 +33,7 @@ Creates a shallow clone of the g3Any
 
 g3Guis do NOT clone their children g3Gui, only their Parts
 
-#### Cloning my GUI 5 times and using Velocity at Position (6, 0) every time
+#### Cloning my GUI 5 times and using Velocity at Position (6, 0) every time without children GUI cloning
 
 <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/methodsClone.gif" height = "auto" width = "400">
 
