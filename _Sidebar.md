@@ -1,8 +1,6 @@
 
 <img width="300" height="auto" alt="Base" src="https://github.com/user-attachments/assets/fa08916f-9984-431c-ace8-5fe78772b44e" />
 
-# Navigation
-
 ## Basics
 
 [Getting Started / Making new 3D GUI](https://github.com/TheEpicBruhman/G3/wiki/Getting-started-(Making-new-3D-GUI))
