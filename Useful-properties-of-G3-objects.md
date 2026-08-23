@@ -4,7 +4,7 @@ There has been a lot of prebaked features / properties to make using G3 easier.
 
 **Some are on gui only (g3Gui), some on parts only (g3Part), and some on both (g3Any)**
 
-[Properties on any g3 object](https://github.com/TheEpicBruhman/G3/wiki/Useful-properties-of-G3-objects#g3any)
+[Properties on all g3 objects](https://github.com/TheEpicBruhman/G3/wiki/Useful-properties-of-G3-objects#g3any)
 
 [Properties only on g3Guis](https://github.com/TheEpicBruhman/G3/wiki/Useful-properties-of-G3-objects#g3gui)
 
