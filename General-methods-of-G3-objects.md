@@ -15,6 +15,13 @@ There has been a lot of prebaked methods to make using G3 easier.
 
 ## g3Any:CustomProperty(key: string, value: ~nil, customCallback: (g3Any: g3.any, oldValue: ~nil, newValue: any) -> ()?)
 
+Used as a constructor to add custom properties to the specific g3Any
+
+Mostly an internal function, although you may find some use in it
+
+Optionally define a custom callback when that value changes. On callback, passes the object, the old value, and the new value\
+This callback happens before the actual value is changed
+
 ***
 
 # g3Gui
