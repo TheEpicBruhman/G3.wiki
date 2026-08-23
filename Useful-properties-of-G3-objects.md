@@ -6,6 +6,10 @@ There has been a lot of prebaked features / properties to make using G3 easier.
 
 # g3Any
 
+## g3Any.Position | g3Any.Offset | g3Any.Rotation | g3Gui.RotationCenter
+
+Explained in [the previous page](https://github.com/TheEpicBruhman/G3/wiki/Move-and-Position-your-GUI)
+
 ## g3Any.Name: string
 
 This differs from g3Any.[coreInstance].Name as it is also used as the prefix of all direct descendants of the g3Any
@@ -39,3 +43,25 @@ Disabling a GUI will also disable all of its children and parts
 ## g3Gui.Children: array of g3Gui
 
 Describes all the g3Gui parented to the g3Gui
+
+## g3Gui.Parts: array of g3Gui
+
+Describes all of the g3Parts parented to the g3Gui
+
+This functions as a list of parts that the specific g3Gui controls
+
+# g3Part
+
+## g3Part.Size: Vector2 | UDim2
+
+Defines the parts size in X and Y components. Think of this as the screen size
+
+Just like g3Any.Position, this also has the option to be a UDim2
+
+### Size as a Vector2
+
+Determines absolute size regardless of offset
+
+## Size as a UDim2
+
+Determines relative size (screen space) based on offset, and then adds the UDim2's offsets afterwards
