@@ -1,4 +1,3 @@
-# General properties of G3 objects
 
 There has been a lot of prebaked features / properties to make using G3 easier. 
 
