@@ -4,3 +4,4 @@
 
 [Move / Position your GUI](https://github.com/TheEpicBruhman/G3/wiki/Move-and-Position-your-GUI)
 
+</h3>
