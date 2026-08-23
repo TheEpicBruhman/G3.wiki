@@ -44,7 +44,9 @@ Currently only two types: Basic and BasicGui
 
 Enables or disables the part being parented to the its proper parent or nil (renders in the workspace or not)
 
-Disabling a GUI will also disable all of its children and parts
+Disabling a GUI will also disable all of its children and parts (This does not reflect on their enabled properties, they stay the same as before)
+
+<img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/propertiesEnabled.gif" height = "auto" width = "400">
 
 ***
 
@@ -68,6 +70,10 @@ This functions as a list of parts that the specific g3Gui controls
 
 Determines the parts size in the Z axis. Think of this as the part's thickness
 
+#### Setting Thickness to 3
+
+<img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/propertiesThickness.gif" height = "auto" width = "400">
+
 ## g3Part.Size: Vector2 | UDim2
 
 Defines the parts size in X and Y components. Think of this as the screen size
@@ -78,8 +84,16 @@ Just like g3Any.Position, this also has the option to be a UDim2
 
 Determines absolute size regardless of offset
 
+#### Setting Size to (3, 3)
+
+<img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/propertiesSizeVector2.gif" height = "auto" width = "400">
+
 ### Size as a UDim2
 
 Determines relative size (screen space) based on offset, and then adds the UDim2's offsets afterwards
 
 Doesnt account for the part's thickness, so you have to account for it using `g3Part.Offset += g3Part.Thickness`
+
+#### Setting Size to (0.5, 0, 0.5, 0) and part.Offset += part.Thickness
+
+<img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/propertiesSizeUDim2.gif" height = "auto" width = "400">
