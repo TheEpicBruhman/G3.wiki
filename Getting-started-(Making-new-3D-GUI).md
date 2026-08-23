@@ -7,11 +7,13 @@ G3 is a Roblox module intended to make 3D GUI a breeze
 1. **g3Gui**
 
     This datatype functions as a container for parts, like ScreenGUIs
+
     Access its core instance (Model) using myG3Gui.Model
 
 2. **g3Part**
 
     This datatype functions as a ui element as a part, like frames or labels
+
     Access its core instance (BasePart) using myG3Part.Part
 3. **g3Point**
 
