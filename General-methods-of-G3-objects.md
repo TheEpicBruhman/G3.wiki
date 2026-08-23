@@ -82,6 +82,8 @@ Used as a shorthand for easily adding new Surface Guis to parts
 
 Made specifically for creating G3 GUIs from scratch, as it automatically attaches the Surface Gui to the back face
 
+Default 100px per stud
+
 #### Attaching a Surface Gui alongside adding a frame with a red background color
 
 <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/methodsAttachSurfaceGui.gif" height = "auto" width = "400">
