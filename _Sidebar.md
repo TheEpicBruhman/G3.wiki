@@ -11,7 +11,7 @@
 
 [General properties of G3 objects](https://github.com/TheEpicBruhman/G3/wiki/General-properties-of-G3-objects)
 
-[General methods of G3 objects](https://github.com/TheEpicBruhman/G3/wiki/General-methods-of-G3)
+[General methods of G3 objects](https://github.com/TheEpicBruhman/G3/wiki/General-methods-of-G3-objects)
 
 # Support G3!
 
