@@ -10,6 +10,8 @@ These are accomplished by **G3 Points** (g3.point), which are 3 to 4 core proper
 
 Offset determines the Z component of the g3Any. Think of this as a distance from the screen
 
+![test]("https://drive.google.com/file/d/1Mcr7baRg4xtJoFhzdwuxTdkwAgytI1kn/preview.gif")
+
 ## g3Any.Position (Vector2 / UDim2)
 
 Position is the X and Y components of the g3Any. Think of this as a 2D position, as where it is on the screen
