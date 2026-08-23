@@ -2,7 +2,7 @@
 
 G3 is a Roblox module intended to make 3D GUI a breeze
 
-### It has 2 core datatypes
+### It has 3 core datatypes
 
 1. **g3Gui**
 
@@ -11,6 +11,9 @@ G3 is a Roblox module intended to make 3D GUI a breeze
 2. **g3Part**
 
     This datatype functions as a ui element as a part, like frames or labels
+3. **g3Point**
+
+    This datatype is used internally to determine where to move G3 objects. Consists of Position, Rotation, RotationCenter, and Offset
 
 In the documentation, g3Any is referring to either of these 2 types
 
