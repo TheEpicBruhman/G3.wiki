@@ -24,7 +24,7 @@ This describes absolute position from the center of the screen. This means a pos
 
 #### Position as a UDim2
 
-This works similarly to UDim2 scaling on 2D UI elements. Relative scaling takes place first, given the current screen offset, and then it adds the offsets from the position UDim2 after
+This works similarly to UDim2 scaling on 2D UI elements. Relative scaling takes place first (position relative to screen space), given the current screen offset, and then it adds the offsets from the position UDim2 after
 
 ## Rotation (Vector3)
 
