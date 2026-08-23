@@ -1,4 +1,4 @@
-# Getting started with G3
+
 
 G3 is a Roblox module intended to make 3D GUI a breeze
 
