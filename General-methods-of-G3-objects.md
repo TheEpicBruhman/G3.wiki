@@ -64,6 +64,14 @@ Adds the instance to the top level of the g3Any table, while also handling uniqu
 
 # g3Gui
 
+## g3Gui.VelocityIterative
+
+Functions the same as Velocity, but ALSO passes the velocity on to all of its children GUI
+
+#### Moving all of my g3Gui at once
+
+<img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/methodsVelocityIterative.gif" height = "auto" width = "400">
+
 ***
 
 # g3Part
