@@ -6,11 +6,11 @@ These are accomplished by **G3 Points** (g3.point), which are 3 to 4 core proper
 
 <img width="937" height="456" alt="image" src="https://github.com/user-attachments/assets/2f056485-54c4-47eb-8221-6f566bf2783e" />
 
-## Offset (Number)
+## g3Any.Offset (Number)
 
 Offset determines the Z component of the g3Any. Think of this as a distance from the screen
 
-## Position (Vector2 / UDim2)
+## g3Any.Position (Vector2 / UDim2)
 
 Position is the X and Y components of the g3Any. Think of this as a 2D position, as where it is on the screen
 
@@ -26,12 +26,12 @@ This describes absolute position from the center of the screen. This means a pos
 
 This works similarly to UDim2 scaling on 2D UI elements. Relative scaling takes place first (position relative to screen space), given the current screen offset, and then it adds the offsets from the position UDim2 after
 
-## Rotation (Vector3)
+## g3Any.Rotation (Vector3)
 
 Rotation is analogous to workspace rotation on g3Parts, but differs for g3Gui
 
 Rotation acting on g3Gui acts as a PivotTo, rotating all of its parts about its RotationCenter (Default 0, 0, 0, or at the center of the gui)
 
-## RotationCenter (Vector3)
+## g3Gui.RotationCenter (Vector3)
 
 RotationCenter is only on g3Gui, and works like a model's pivot. It works as a relative shift from the GUIs center, and is only used to determine where the rotation is rotating about
