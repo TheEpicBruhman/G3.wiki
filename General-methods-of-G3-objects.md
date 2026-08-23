@@ -13,6 +13,16 @@ There has been a lot of prebaked methods to make using G3 easier.
 
 # g3Any
 
+## g3Any:Velocity(point: g3.point)
+
+Adds to the g3Any's g3.point this new point. Think of this as defining an instantaneous velocity for the next frame
+
+Automatically handles partial points (such as only inputting Rotation or Position)
+
+#### Using Velocity with Position (0.1, 0) and Rotation (1, 0, 0)
+
+<img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/methodsVelocity.gif" height = "auto" width = "400">
+
 ## g3Any:CustomProperty(key: string, value: ~nil, customCallback: (g3Any: g3.any, oldValue: ~nil, newValue: any) -> ()?)
 
 Used as a constructor to add custom properties to the specific g3Any
