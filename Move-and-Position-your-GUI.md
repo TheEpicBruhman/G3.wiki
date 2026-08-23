@@ -1,4 +1,3 @@
-# Move / Position your GUI
 
 After creating your GUI, the next most important thing to do is to position it the way you want
 
