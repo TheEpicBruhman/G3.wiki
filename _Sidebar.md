@@ -1,3 +1,6 @@
+
+<img width="778" height="317" alt="Base" src="https://github.com/user-attachments/assets/fa08916f-9984-431c-ace8-5fe78772b44e" />
+
 # Support G3!
 
 If you are interested in G3 expanding beyond a passion project, or if you want to boost G3 along with its development and see more advanced features, please donate!
