@@ -4,6 +4,10 @@ There has been a lot of prebaked features / properties to make using G3 easier.
 
 **Some are on gui only (g3Gui), some on parts only (g3Part), and some on both (g3Any)**
 
+[g3Any](https://github.com/TheEpicBruhman/G3/wiki/Useful-properties-of-G3-objects#g3any)\
+[g3Gui](https://github.com/TheEpicBruhman/G3/wiki/Useful-properties-of-G3-objects#g3gui)\
+[g3Part](https://github.com/TheEpicBruhman/G3/wiki/Useful-properties-of-G3-objects#g3part)
+
 # g3Any
 
 ## g3Any.Position | g3Any.Offset | g3Any.Rotation | g3Gui.RotationCenter
