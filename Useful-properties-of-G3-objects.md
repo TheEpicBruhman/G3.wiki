@@ -44,7 +44,7 @@ Disabling a GUI will also disable all of its children and parts
 
 Describes all the g3Gui parented to the g3Gui
 
-## g3Gui.Parts: array of g3Gui
+## g3Gui.Parts: array of g3Part
 
 Describes all of the g3Parts parented to the g3Gui
 
