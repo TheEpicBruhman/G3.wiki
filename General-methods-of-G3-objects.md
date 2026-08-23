@@ -41,7 +41,7 @@ g3Guis do NOT clone their children g3Gui, only their Parts
 
 Destroys the g3Any AND all of its children and parts, if any
 
-#### Destroying my cloned GUI
+#### Destroying my GUIs
 
 <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/methodsDestroy.gif" height = "auto" width = "400">
 
