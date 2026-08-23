@@ -22,6 +22,12 @@ Mostly an internal function, although you may find some use in it
 Optionally define a custom callback when that value changes. On callback, passes the object, the old value, and the new value\
 This callback happens before the actual value is changed
 
+## g3Any:BindPartToTable(value: Instance, nameOfValue: string)
+
+Mostly an internal function, but is useful if you are dealing with adding new instances parented to your g3Any. 
+
+Adds the instance to the top level of the g3Any table, while also handling unique naming and inheriting the g3Any's name
+
 ***
 
 # g3Gui
