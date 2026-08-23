@@ -8,6 +8,8 @@ There has been a lot of prebaked features / properties to make using G3 easier.
 [g3Gui](https://github.com/TheEpicBruhman/G3/wiki/Useful-properties-of-G3-objects#g3gui)\
 [g3Part](https://github.com/TheEpicBruhman/G3/wiki/Useful-properties-of-G3-objects#g3part)
 
+***
+
 # g3Any
 
 ## g3Any.Position | g3Any.Offset | g3Any.Rotation | g3Gui.RotationCenter
@@ -42,6 +44,8 @@ Enables or disables the part being parented to the its proper parent or nil (ren
 
 Disabling a GUI will also disable all of its children and parts
 
+***
+
 # g3Gui
 
 ## g3Gui.Children: array of g3Gui
@@ -53,6 +57,8 @@ Describes all the g3Gui parented to the g3Gui
 Describes all of the g3Parts parented to the g3Gui
 
 This functions as a list of parts that the specific g3Gui controls
+
+***
 
 # g3Part
 
