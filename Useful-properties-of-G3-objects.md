@@ -52,6 +52,10 @@ This functions as a list of parts that the specific g3Gui controls
 
 # g3Part
 
+## g3Part.Thickness: number
+
+Determines the parts size in the Z axis. Think of this as the part's thickness
+
 ## g3Part.Size: Vector2 | UDim2
 
 Defines the parts size in X and Y components. Think of this as the screen size
@@ -62,6 +66,8 @@ Just like g3Any.Position, this also has the option to be a UDim2
 
 Determines absolute size regardless of offset
 
-## Size as a UDim2
+### Size as a UDim2
 
 Determines relative size (screen space) based on offset, and then adds the UDim2's offsets afterwards
+
+Doesnt account for the part's thickness, so you have to account for it using `g3Part.Offset += g3Part.Thickness`
