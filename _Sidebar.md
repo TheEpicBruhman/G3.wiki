@@ -1,4 +1,4 @@
-## Support G3!
+# Support G3!
 
 If you are interested in G3 expanding beyond a passion project, or if you want to boost G3 along with its development and see more advanced features, please donate!
 
