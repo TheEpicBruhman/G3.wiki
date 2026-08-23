@@ -23,6 +23,18 @@ Automatically handles partial points (such as only inputting Rotation or Positio
 
 <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/methodsVelocity.gif" height = "auto" width = "400">
 
+#### Velocity only affecting the top GUI and its parts, and not any children GUIs
+
+<img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/methodsVelocityOddity.gif" height = "auto" width = "400">
+
+## g3Any:Clone()
+
+Creates a shallow clone of the g3Any
+
+g3Guis do NOT clone their children g3Gui, only their Parts
+
+#### Cloning my GUI 5 times and using Velocity at Position (6, 0) every time
+
 ## g3Any:CustomProperty(key: string, value: ~nil, customCallback: (g3Any: g3.any, oldValue: ~nil, newValue: any) -> ()?)
 
 Used as a constructor to add custom properties to the specific g3Any
