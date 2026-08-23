@@ -1,5 +1,5 @@
 
-<img width="778" height="317" alt="Base" src="https://github.com/user-attachments/assets/fa08916f-9984-431c-ace8-5fe78772b44e" />
+<img width="300" height="auto" alt="Base" src="https://github.com/user-attachments/assets/fa08916f-9984-431c-ace8-5fe78772b44e" />
 
 # Support G3!
 
