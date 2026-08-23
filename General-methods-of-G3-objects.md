@@ -13,6 +13,8 @@ There has been a lot of prebaked methods to make using G3 easier.
 
 # g3Any
 
+## g3Any:CustomProperty(key: string, value: ~nil, customCallback: (g3Any: g3.any, oldValue: ~nil, newValue: any) -> ()?)
+
 ***
 
 # g3Gui
