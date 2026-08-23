@@ -6,14 +6,12 @@ G3 is a Roblox module intended to make 3D GUI a breeze
 
 1. **g3Gui**
 
-    This datatype functions as a container for parts, like ScreenGUIs
-
+    This datatype functions as a container for parts, like ScreenGUIs\
     Access its core instance (Model) using myG3Gui.Model
 
 2. **g3Part**
 
-    This datatype functions as a ui element as a part, like frames or labels
-
+    This datatype functions as a ui element as a part, like frames or labels\
     Access its core instance (BasePart) using myG3Part.Part
 3. **g3Point**
 
@@ -27,10 +25,8 @@ In the documentation, g3Any is referring to either of these 2 types
 
 <summary><h2> Creating from scratch </h2></summary>
 
-You can create 3D GUI from scratch, and this works similarly to making new parts and models from Instance.new()
-
-**To start, you have to make the GUI** (The container for parts). This is quite simply done with `g3.NewGui(name: string)`
-
+You can create 3D GUI from scratch, and this works similarly to making new parts and models from Instance.new()\
+**To start, you have to make the GUI** (The container for parts). This is quite simply done with `g3.NewGui(name: string)`\
 <sub> All new G3 GUI starts off with default 3 offset </sub>
 
 ***
@@ -68,8 +64,7 @@ With that, you can either:
 
 <summary> <h2>Creating from a pre-existing model</h2> </summary>
 
-You can also create G3 GUI by converting a model into one. Creating GUI this way is a completely separate workflow than starting from scratch
-
+You can also create G3 GUI by converting a model into one. Creating GUI this way is a completely separate workflow than starting from scratch\
 To convert a model into a 3D GUI, use `g3.FromModel(model: Model)`
 
 <h2 align = "center"> Converting a model into a GUI </h2>
