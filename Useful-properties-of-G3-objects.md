@@ -46,7 +46,7 @@ Enables or disables the part being parented to the its proper parent or nil (ren
 
 Disabling a GUI will also disable all of its children and parts (This does not reflect on their enabled properties, they stay the same as before)
 
-### Disabling a g3Gui
+#### Disabling a g3Gui
 
 <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/propertiesEnabled.gif" height = "auto" width = "400">
 
