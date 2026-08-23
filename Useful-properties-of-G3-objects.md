@@ -2,7 +2,7 @@
 
 There has been a lot of prebaked features / properties to make using G3 easier. 
 
-Some are on gui only (g3Gui), some on parts only (g3Part), and some on both (g3Any)
+**Some are on gui only (g3Gui), some on parts only (g3Part), and some on both (g3Any)**
 
 # g3Any
 
@@ -33,3 +33,9 @@ Currently only two types: Basic and BasicGui
 Enables or disables the part being parented to the its proper parent or nil (renders in the workspace or not)
 
 Disabling a GUI will also disable all of its children and parts
+
+# g3Gui
+
+## g3Gui.Children: array of g3Gui
+
+Describes all the g3Gui parented to the g3Gui
