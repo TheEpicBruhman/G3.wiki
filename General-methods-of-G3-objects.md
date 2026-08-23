@@ -37,6 +37,14 @@ g3Guis do NOT clone their children g3Gui, only their Parts
 
 <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/methodsClone.gif" height = "auto" width = "400">
 
+## g3Any:Destroy()
+
+Destroys the g3Any AND all of its children and parts, if any
+
+#### Destroying my cloned GUI
+
+<img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/methodsDestroy.gif" height = "auto" width = "400">
+
 ## g3Any:CustomProperty(key: string, value: ~nil, customCallback: (g3Any: g3.any, oldValue: ~nil, newValue: any) -> ()?)
 
 Used as a constructor to add custom properties to the specific g3Any
