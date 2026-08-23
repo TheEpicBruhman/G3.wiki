@@ -1,4 +1,4 @@
-# Learn how to use G3!
+
 
 G3 is a ModuleScript that gives a powerful interface to handle 3D GUI
 
