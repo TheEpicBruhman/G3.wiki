@@ -75,6 +75,23 @@ Higher numbers may spread out performance more evenly, though too many could use
 
 ### c.occlusionSpeedDial: int between 1 and 4, default: 3
 
-This config determines the accuracy that the occlusion script 
+This config determines the accuracy that the occlusion script will use
+
+**This has a HIGH performance impact, higher numbers provide substantial performance boosts**
+
+Settings go as follows: \
+1 = Entirely accurate\
+2 = Mostly accurate, although skips out on specific part geometry\
+3 = Somewhat accurate, only checks the bounding box of the each GUI\
+4 = Fairly inaccurate, only checks the bounding box of only top-level GUI
+
+As mentioned above in c.occlusion, the occlusion checking was flickering \
+due to the speed dial defaulting to level 3, which carries some inaccuracy
+
+<h1 align = "center"> </h1>
+
+<p align = "center">
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/ccd6b164-ba66-44c0-b736-4831f7da7281" />
+</p>
 
 </details>
