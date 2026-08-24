@@ -16,7 +16,7 @@ This is a universal scaling factor that affects the scaling of g3 points (Positi
 
 This also supports models created from `g3.FromModel()`
 
-#### Different relative scaling options (Benchmarked using <pre> g3.NewPartToGui() </pre>)
+#### Different relative scaling options (Benchmarked using g3.NewPartToGui())
 
 <img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/9e573c35-a789-4978-a4db-ed5f914e55e3" />
 <img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/45e0bbcf-9359-4f48-8e65-e98eb75fc4ee" />
