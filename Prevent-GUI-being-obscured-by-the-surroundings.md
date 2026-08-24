@@ -46,8 +46,7 @@ Determines whether to turn on or off occlusion code
 You can modify the occlusion function to include your own custom handling
 
 Typically, they are set to this
-<pre> 
---If you want custom occlusion behavior, you can use the following as a function run on each occluding part
+<pre> --If you want custom occlusion behavior, you can use the following as a function run on each occluding part
 c.occlusionON = function (part: BasePart)
 
 	--Update the transparency of the object
