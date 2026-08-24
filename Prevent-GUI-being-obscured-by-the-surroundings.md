@@ -41,7 +41,11 @@ There is quite a lot of config for this
 
 Determines whether to turn on or off occlusion code
 
-### (c.occlusionON | c.occlusionOFF): function
+#### Default occlusion behavior looks like this
+
+<img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/occlusion.gif" height = "auto" width = "600">
+
+### c.occlusionON | c.occlusionOFF: function
 
 You can modify the occlusion function to include your own custom handling
 
@@ -51,13 +55,13 @@ c.occlusionON = function (part: BasePart)
 
 	--Update the transparency of the object
 	--You can modify this transparency value to whatever you want from 0 - 1
-	part.LocalTransparencyModifier = 0.6
+	<b> part.LocalTransparencyModifier = 0.6 </b>
 end
 
 c.occlusionOFF = function (part: BasePart)
 
 	--Update the transparency of the object back to 0
-	part.LocalTransparencyModifier = 0
+	<b> part.LocalTransparencyModifier = 0 </b>
 end
 </pre>
 
