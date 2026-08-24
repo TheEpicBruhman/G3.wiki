@@ -54,6 +54,25 @@ Mostly an internal function, although you may find some use in it
 Optionally define a custom callback when that value changes. On callback, passes the object, the old value, and the new value\
 This callback happens before the actual value is changed
 
+#### Code snippet 
+
+<pre>
+--Setup
+local gui = g3.NewGui("test")
+
+gui:CustomProperty("myProperty", 50, function(_, oldValue, newValue) 
+	print(oldValue, newValue)
+end)
+
+gui.myProperty = 5
+
+gui.myProperty = "five"
+
+--This code snippet prints out:
+--50 5
+--5 five
+</pre>
+
 ## g3Any:BindPartToTable(value: Instance, nameOfValue: string)
 
 Mostly an internal function, but is useful if you are dealing with adding new instances parented to your g3Any. 
