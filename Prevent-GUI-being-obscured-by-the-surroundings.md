@@ -12,6 +12,10 @@ Relative scaling is a config option that determines the scaling of all G3 object
 
 This config goes from 0.01 to 10, where the smaller the value is, the closer it appears to the screen
 
+This is a universal scaling factor that affects the scaling of g3 points (Position, Offset, etc.) and sizing (Size, Thickness)
+
+This also supports models created from `g3.FromModel()`
+
 #### Different relative scaling options (Benchmarked using g3.NewPartToGui())
 
 <img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/9e573c35-a789-4978-a4db-ed5f914e55e3" />
