@@ -102,7 +102,7 @@ This prints out
                     ["Model"] = test,
                     ["Velocity"] = "function",
                     ["VelocityIterative"] = "function",
-                    <b>["Weld"] = test's Weld,</b>
+                    <b>["Weld"] = test's Weld,  -- Our new binded part </b> 
                     ["__internal"] =  ▶ {...}
 }
 
