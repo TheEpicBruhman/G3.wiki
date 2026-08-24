@@ -88,7 +88,7 @@ Settings go as follows: \
 As mentioned above in c.occlusion, the occlusion checking was flickering \
 due to the speed dial defaulting to level 3, which carries some inaccuracy
 
-<h1 align = "center"> </h1>
+<h1 align = "center"> Full accuracy occlusion (Speed 1) </h1>
 
 <p align = "center">
 <img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/ccd6b164-ba66-44c0-b736-4831f7da7281" />
