@@ -94,4 +94,24 @@ due to the speed dial defaulting to level 3, which carries some inaccuracy
 <img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/ccd6b164-ba66-44c0-b736-4831f7da7281" />
 </p>
 
+
+<h1 align = "center"> Less accurate but quicker checking (Speed 2) </h1>
+
+<p align = "center">
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/da309360-da78-4825-91bb-b6b2bc264258" />
+</p>
+
+
+<h1 align = "center"> Quite inaccurate but MUCH quicker checking (Speed 3) </h1>
+
+<p align = "center">
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/5a14b996-3b03-4d09-ae3b-6e23dc434b66" />
+</p>
+
+<h1 align = "center"> VERY inaccurate but near-INSTANT checking (Speed 4) </h1>
+
+<p align = "center">
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/1c4893ad-04fb-4182-8788-249c0cb2ad06" />
+</p>
+
 </details>
