@@ -1,4 +1,3 @@
-## Capping the player's minimum zoom
 
 The issue of your GUI hiding behind the Player can occur if the player zooms in close to first person
 
