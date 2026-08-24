@@ -8,6 +8,16 @@ There are two ways to attack this problem
 
 <summary> <h2> Relative Scaling </summary>
 
+Relative scaling is a config option that determines the scaling of all G3 objects, similar to Pixels Per Stud on ScreenGui
+
+This config goes from 0.01 to 10, where the smaller the value is, the closer it appears to the screen
+
+#### Different relative scaling options
+
+<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/9e573c35-a789-4978-a4db-ed5f914e55e3" />
+<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/45e0bbcf-9359-4f48-8e65-e98eb75fc4ee" />
+<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/476dc1cf-361d-4191-99df-48b9f8717967" />
+
 
 </details>
 
