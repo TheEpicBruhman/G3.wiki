@@ -41,7 +41,7 @@ There is quite a lot of config for this
 
 Determines whether to turn on or off occlusion code
 
-#### Default occlusion behavior looks like this
+#### Default occlusion behavior looks like this (Flickering for a reason discussed in a minute)
 
 <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/occlusion.gif" height = "auto" width = "600">
 
