@@ -79,6 +79,37 @@ Mostly an internal function, but is useful if you are dealing with adding new in
 
 Adds the instance to the top level of the g3Any table, while also handling unique naming and inheriting the g3Any's name
 
+Doesnt automatically parent it to the g3Any
+
+#### Code snippet
+
+<pre>
+
+--Setup
+local gui = g3.NewGui("test")
+local iWantToBindThisInstance = Instance.new("Weld", gui.Model)
+
+gui:BindPartToTable(iWantToBindThisInstance, "Weld")
+
+--[[
+This prints out
+
+ {
+                    ["BindPartToTable"] = "function",
+                    ["Clone"] = "function",
+                    ["CustomProperty"] = "function",
+                    ["Destroy"] = "function",
+                    ["Model"] = test,
+                    ["Velocity"] = "function",
+                    ["VelocityIterative"] = "function",
+                    <b>["Weld"] = test's Weld,</b>
+                    ["__internal"] =  ▶ {...}
+}
+
+]]
+
+</pre>
+
 ***
 
 # g3Gui
