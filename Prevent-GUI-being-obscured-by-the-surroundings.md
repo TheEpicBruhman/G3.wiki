@@ -14,9 +14,9 @@ This config goes from 0.01 to 10, where the smaller the value is, the closer it 
 
 #### Different relative scaling options
 
-<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/9e573c35-a789-4978-a4db-ed5f914e55e3" />
-<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/45e0bbcf-9359-4f48-8e65-e98eb75fc4ee" />
-<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/476dc1cf-361d-4191-99df-48b9f8717967" />
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/9e573c35-a789-4978-a4db-ed5f914e55e3" />
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/45e0bbcf-9359-4f48-8e65-e98eb75fc4ee" />
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/476dc1cf-361d-4191-99df-48b9f8717967" />
 
 
 </details>
