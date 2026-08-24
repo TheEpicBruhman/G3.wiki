@@ -6,14 +6,14 @@ There are two ways to attack this problem
 
 <details>
 
-<summary> <h1> Relative Scaling </summary>
+<summary> <h2> Relative Scaling </summary>
 
 
 </details>
 
 <details>
 
-<summary> <h1> Occlusion </summary>
+<summary> <h2> Occlusion </summary>
 
 
 </details>
