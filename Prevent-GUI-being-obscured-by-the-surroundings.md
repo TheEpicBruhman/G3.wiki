@@ -111,7 +111,7 @@ due to the speed dial defaulting to level 3, which carries some inaccuracy
 <h1 align = "center"> VERY inaccurate but near-INSTANT checking (Speed 4) </h1>
 
 <p align = "center">
-<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/1c4893ad-04fb-4182-8788-249c0cb2ad06" />
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/9fa0d52f-df1a-410d-9eef-7b5df1b0cbb2" />
 </p>
 
 </details>
