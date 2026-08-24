@@ -45,7 +45,7 @@ Destroys the g3Any AND all of its children and parts, if any
 
 <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/methodsDestroy.gif" height = "auto" width = "400">
 
-## g3Any:CustomProperty(key: string, value: ~nil, customCallback: (g3Any: g3.any, oldValue: ~nil, newValue: any) -> ()?)
+## g3Any:CustomProperty(key: string, value: ~nil, customCallback: <br> (g3Any: g3.any, oldValue: ~nil, newValue: any) -> ()?)
 
 Used as a constructor to add custom properties to the specific g3Any
 
