@@ -10,7 +10,7 @@ There are two ways to attack this problem
 
 Relative scaling is found in the config
 
-### c.relativeScaling (number
+### c.relativeScaling: number, default: 1
 
 Relative scaling determines the scaling of all G3 objects, similar to Pixels Per Stud on ScreenGui
 
@@ -37,7 +37,7 @@ Occlusion is a core feature in G3 that (typically) makes parts transparent when 
 
 There is quite a lot of config for this
 
-### c.occlusion (boolean)
+### c.occlusion: boolean, default: false
 
 Determines whether to turn on or off occlusion code
 
@@ -45,7 +45,7 @@ Determines whether to turn on or off occlusion code
 
 <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/occlusion.gif" height = "auto" width = "600">
 
-### c.occlusionON | c.occlusionOFF: function
+### c.occlusionON | c.occlusionOFF: function, default: shown below
 
 You can modify the occlusion function to include your own custom handling
 
@@ -64,5 +64,15 @@ c.occlusionOFF = function (part: BasePart)
 	<b> part.LocalTransparencyModifier = 0 </b>
 end
 </pre>
+
+### c.occlusionActors: int, default: 16
+
+Internal config that determines amount of actors used on the occlusion actor script
+
+Higher numbers may spread out performance more evenly, though too many could use up device resources
+
+### c.occlusionSpeedDial: int between 1 and 4, default: 3
+
+This config determines the accuracy that the occlusion script 
 
 </details>
