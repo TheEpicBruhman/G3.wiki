@@ -8,11 +8,15 @@ There are two ways to attack this problem
 
 <summary> <h2> Relative Scaling </summary>
 
-Relative scaling is a config option that determines the scaling of all G3 objects, similar to Pixels Per Stud on ScreenGui
+Relative scaling is found in the config
+
+### c.relativeScaling (number
+
+Relative scaling determines the scaling of all G3 objects, similar to Pixels Per Stud on ScreenGui
 
 This config goes from 0.01 to 10, where the smaller the value is, the closer it appears to the screen
 
-This is a universal scaling factor that affects the scaling of g3 points (Position, Offset, etc.) and sizing (Size, Thickness)
+**This is a universal scaling factor that affects the scaling of g3 points (Position, Offset, etc.) and sizing (Size, Thickness)**
 
 This also supports models created from `g3.FromModel()`
 
@@ -29,5 +33,33 @@ This also supports models created from `g3.FromModel()`
 
 <summary> <h2> Occlusion </summary>
 
+Occlusion is a core feature in G3 that (typically) makes parts transparent when that part is occluding the GUI
+
+There is quite a lot of config for this
+
+### c.occlusion (boolean)
+
+Determines whether to turn on or off occlusion code
+
+### (c.occlusionON | c.occlusionOFF): function
+
+You can modify the occlusion function to include your own custom handling
+
+Typically, they are set to this
+<pre> 
+--If you want custom occlusion behavior, you can use the following as a function run on each occluding part
+c.occlusionON = function (part: BasePart)
+
+	--Update the transparency of the object
+	--You can modify this transparency value to whatever you want from 0 - 1
+	part.LocalTransparencyModifier = 0.6
+end
+
+c.occlusionOFF = function (part: BasePart)
+
+	--Update the transparency of the object back to 0
+	part.LocalTransparencyModifier = 0
+end
+</pre>
 
 </details>
