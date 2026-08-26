@@ -11,7 +11,7 @@ If you are creating GUIs from scratch, or merging parts in runtime, you can use 
 
 This function merges any number of g3 parts to the first g3 part
 
-This has a MAJOR boost for G3's performance. As most of G3's cost resides in the workspace:BulkMoveTo() that occurs every frame,
+**This has a MAJOR boost for G3's performance**. As most of G3's cost resides in the workspace:BulkMoveTo() that occurs every frame,
 reducing the amount of individual parts it has to move removes the impact of all the parts it merged
 
 ### How to determine what to merge
