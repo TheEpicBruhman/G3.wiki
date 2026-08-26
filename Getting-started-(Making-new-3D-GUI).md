@@ -7,12 +7,18 @@ G3 is a Roblox module intended to make 3D GUI a breeze
 1. **g3Gui**
 
     This datatype functions as a container for parts, like ScreenGUIs\
-    **Updating the position of a GUI moves all of the GUIs parts with it, but not any of its children GUI**\
+    **Updating the position of a GUI moves all of the GUIs parts with it, but not any of its children GUI**
+
     Access its core instance (Model) using myG3Gui.Model
 
 2. **g3Part**
 
-    This datatype functions as a ui element as a part, like frames or labels\
+    This datatype functions as a UI element as a part, like frames or labels
+
+    You can retrieve any part easily by using g3.`FindFirstChild(source: array of g3.part, name: string)`\
+    This searches through an array of g3Parts (Like g3Gui.Parts | _G.G3.allParts)\
+    and spits out the first g3.part with the given name
+
     Access its core instance (BasePart) using myG3Part.Part
 3. **g3Point**
 
