@@ -16,8 +16,8 @@ G3 is a Roblox module intended to make 3D GUI a breeze
     This datatype functions as a UI element as a part, like frames or labels
 
     You can retrieve any part easily by using `g3.FindFirstChild(source: array of g3.part, name: string)`\
-    This searches through an array of g3Parts (Like g3Gui.Parts | _G.G3.allParts)\
-    and spits out the first g3.part with the given name
+    This searches through an array of g3Parts (Like g3Gui.Parts or _G.G3.allParts)\
+    and spits out the first g3Part with the given name
 
     Access its core instance (BasePart) using **myG3Part.Part**
 3. **g3Point**
