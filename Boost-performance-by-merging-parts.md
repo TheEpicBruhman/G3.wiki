@@ -19,3 +19,13 @@ reducing the amount of individual parts it has to move removes the impact of all
 A simple way to deduce what parts to merge is to see what parts have to move by themselves individually
 
 Essentially, **if a part doesnt have to move individually, then its best to merge them**
+
+<h2 align = "center"> Parts move seperately, so its not worth merging </h2>
+<p align = "center"> 
+ <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/mergingDontMerge.gif" height = "auto" width = "600"\>
+</p>
+
+<h2 align = "center"> Parts move together, so it IS worth merging </h2>
+<p align = "center"> 
+ <img src = "https://github.com/TheEpicBruhman/G3-Gifs/blob/main/mergingDoMerge.gif" height = "auto" width = "600"\>
+</p>
