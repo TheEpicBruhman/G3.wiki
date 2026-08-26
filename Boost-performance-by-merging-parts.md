@@ -45,5 +45,5 @@ As parts are only moved when the frame begins rendering, any merge you do before
 
 <h2 align = "center"> Parts have moved, so they merged correctly </h2>
 <p align = "center"> 
- <img src = "https://github.com/user-attachments/assets/c3e64cbc-e74c-440a-90c6-6689bc7e40ef" height = "auto" width = "600"\>
+ <img src = "https://github.com/user-attachments/assets/becb749d-96d7-41b2-99dd-e029e98844b2" height = "auto" width = "600"\>
 </p>
