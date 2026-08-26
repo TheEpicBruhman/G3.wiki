@@ -17,6 +17,8 @@
 
 [Prevent GUI being obscured by the surroundings](https://github.com/TheEpicBruhman/G3/wiki/Prevent-GUI-being-obscured-by-the-surroundings)
 
+## Advanced
+
 [Boost performance by merging parts](https://github.com/TheEpicBruhman/G3/wiki/Boost-performance-by-merging-parts)
 
 # Support G3!
