@@ -7,7 +7,8 @@ This might seem a little choking, but G3 provides a way to increase this maximum
 There are two ways you can approach merging parts. If creating from model, just union parts together before converting.
 
 If you are creating GUIs from scratch, or merging parts in runtime, you can use \
-`g3.MergeParts(g3Part: g3.part, mergedParts: array of g3.part)`\
+`g3.MergeParts(g3Part: g3.part, mergedParts: array of g3.part)`
+
 This function merges any number of g3 parts to the first g3 part
 
 This has a MAJOR boost for G3's performance. As most of G3's cost resides in the workspace:BulkMoveTo() that occurs every frame,
