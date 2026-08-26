@@ -9,7 +9,7 @@ G3 is a Roblox module intended to make 3D GUI a breeze
     This datatype functions as a container for parts, like ScreenGUIs\
     **Updating the position of a GUI moves all of the GUIs parts with it, but not any of its children GUI**
 
-    Access its core instance (Model) using myG3Gui.Model
+    Access its core instance (Model) using **myG3Gui.Model**
 
 2. **g3Part**
 
@@ -19,7 +19,7 @@ G3 is a Roblox module intended to make 3D GUI a breeze
     This searches through an array of g3Parts (Like g3Gui.Parts | _G.G3.allParts)\
     and spits out the first g3.part with the given name
 
-    Access its core instance (BasePart) using myG3Part.Part
+    Access its core instance (BasePart) using **myG3Part.Part**
 3. **g3Point**
 
     This datatype is used internally to determine where to move G3 objects. Consists of Position, Rotation, RotationCenter, and Offset
